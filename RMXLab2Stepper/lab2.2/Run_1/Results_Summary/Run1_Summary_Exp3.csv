@@ -1,0 +1,5 @@
+Run,DriveMode,Accel_Hz_per_s,MaxFreq_Hz,MaxSpeed_rad_s
+1,FullStep,200,200.199996948242,17.64078
+1,FullStep,500,200.5,14.57282
+1,FullStep,1000,201,3.067962
+1,FullStep,2000,202,5.368933

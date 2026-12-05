@@ -1,0 +1,4 @@
+Run,DriveMode,LossFreq_Hz
+2,FullStep,200
+2,HalfStep,200
+2,Micro_1_4,400
